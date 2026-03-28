@@ -1,0 +1,12 @@
+streamlit
+pandas
+openpyxl
+langchain
+langgraph
+chromadb
+sentence-transformers
+pydantic
+python-dotenv
+langchain-google-genai
+google-generativeai
+scikit-learn
